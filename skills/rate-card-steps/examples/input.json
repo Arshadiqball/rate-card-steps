@@ -1,0 +1,15 @@
+{
+  "floor": 400,
+  "packages": [
+    {
+      "name": "Review",
+      "price": 400,
+      "deliverable": "one written review"
+    },
+    {
+      "name": "Build",
+      "price": 1200,
+      "deliverable": "one landing page"
+    }
+  ]
+}
